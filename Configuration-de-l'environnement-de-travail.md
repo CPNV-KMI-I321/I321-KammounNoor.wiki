@@ -1,5 +1,5 @@
 
-
+# Les logiciels à installer
 ## Git SCM
 * **Rôle:** VCS (Version Control System) pour le suivi des versions et la collaboration.
 *  **Version minimale requise:** 2.51.0 ou ultérieure
